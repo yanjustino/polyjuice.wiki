@@ -46,6 +46,42 @@ an area of land that has its own government, army, etc.
 | string |  P  | **Name**           | Country Name  |
 | string |  P  | **Code**           | Country Code  |
 
+## Gender
+the state of being...
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Random**          | male, female, non-binary, agender, androgyne, bi-gender and pan-gender"  |
+| string |  P  | **Binary**          | male female  |
+
+## Geolocation
+technology that shows the place where you are when using the internet or a mobile phone
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| double |  P  | **Latitude**        | Latitude  |
+| double |  P  | **Longitude**       | Longitude  |
+
+## Identification
+an official document that shows or proves who you are
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **DriversLicense**        | Drivers License  |
+| string |  P  | **Ssn**       |  SSN  |
+| string |  P  | **Ethnicity**       | Ethnicity  |
+
+## Internet
+a system that connects computers around the world so you can share information with other people
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **HttpUri**        | Http Uri  |
+| string |  P  | **DomainName**       |  Domain Name  |
+| string |  P  | **IpV4**       | IPV4  |
+| string |  M  | **Uri(string protocol)**       |   |
+| string |  M  | **Email(string name)**       |    |
+| string |  P  | **DisposableEmail(string name)**       |    |
 
 References:
 https://dictionary.cambridge.org/
