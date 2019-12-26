@@ -83,5 +83,39 @@ a system that connects computers around the world so you can share information w
 | string |  M  | **Email(string name)**       |    |
 | string |  P  | **DisposableEmail(string name)**       |    |
 
-References:
+
+## Job
+the work that you do in order to get money
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Title**           | Job Title  |
+
+## Locale
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Language**           | Language  |
+| string |  P  | **LanguageCode**           | Language Code  |
+
+## Name
+the word or words that a person, thing, or place is known by:
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **FirstName**           | First Name  |
+| string |  P  | **LastName**           | Last Name  |
+| string |  P  | **FullName**           | Full Name  |
+| string |  P  | **NameWithPrefix**           | Name With Prefix  |
+
+## Phone
+a device that uses either a system of wires along which electrical signals are sent or a system of radio signals to make it possible for you to speak to someone in another place who has a similar device:
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Number**           | Phone Number  |
+| string |  P  | **ShortPhoneNumber**           | Short Phone Number  |
+
+
+### References:
 https://dictionary.cambridge.org/
