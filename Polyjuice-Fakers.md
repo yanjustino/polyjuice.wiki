@@ -31,8 +31,20 @@ an organization that sells things or services
 | string |  P  | **CompanyName**           | Company Name        |
 
 
+## Conference
+a large meeting, often lasting a few days, where people talk about a subject
 
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Title**           | Conference Title  |
 
+## Country
+an area of land that has its own government, army, etc.
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Name**           | Country Name  |
+| string |  P  | **Code**           | Country Code  |
 
 
 References:
