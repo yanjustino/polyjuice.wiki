@@ -115,6 +115,30 @@ a device that uses either a system of wires along which electrical signals are s
 |--------|-----|---------------------|-------------------|
 | string |  P  | **Number**           | Phone Number  |
 | string |  P  | **ShortPhoneNumber**           | Short Phone Number  |
+| string |  M  | **Imei()**           | IMEI  |
+
+## Price
+the amount of money for which something is sold:
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| decimal |  P  | **Value**           | Value |
+
+## Product
+something that is made to be sold, usually something that is produced by an industrial process or, less commonly, something that is grown or obtained through farming:
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Name**           | Name |
+
+## Vehicle
+a machine, usually with wheels and an engine, used for transporting people or goods on land, especially on roads:
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  P  | **Make**           | Make |
+| string |  P  | **Model**           | Model |
+| string |  P  | **Trim**           | Trim |
 
 
 ### References:
