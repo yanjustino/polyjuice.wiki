@@ -98,6 +98,18 @@ the work that you do in order to get money
 | string |  P  | **Language**           | Language  |
 | string |  P  | **LanguageCode**           | Language Code  |
 
+## Lorem
+
+| Type   |  S* | Field               | Description       |
+|--------|-----|---------------------|-------------------|
+| string |  M  | **Word()**            | Word  |
+| string |  M  | **Words(size=3)**            | Words  |
+| string |  M  | **Sentence(int size = 4)**            | Sentence  |
+| string |  M  | **Sentences(int size = 3)**            | Sentences  |
+| string |  M  | **Paragraph(size=3)**            | Paragraph  |
+| string |  M  | **Paragraphs(size=3)**            | Paragraphs  |
+| string |  M  | **Characters(size=255)**            | Characters  |
+
 ## Name
 the word or words that a person, thing, or place is known by:
 
